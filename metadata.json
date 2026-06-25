@@ -1,0 +1,6 @@
+{
+  "name": "Molli Aravind Sai - Engineering Portfolio & Dashboard",
+  "description": "Interactive professional portfolio and engineering operations dashboard for Molli Aravind Sai, Mechanical Engineer. Features a real-time production simulator (OEE, cycle studies), heat exchanger thermal simulation, and an AI-powered Career Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
